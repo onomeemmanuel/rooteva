@@ -1,0 +1,14 @@
+{
+  "name": "rooteva",
+  "version": "1.0.0",
+  "description": "Rootèva - Botanical Hair Science",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "send-value": "node send-value.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.14"
+  }
+}
