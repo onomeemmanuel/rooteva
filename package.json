@@ -4,8 +4,8 @@
   "description": "Rootèva - Botanical Hair Science",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "send-value": "node send-value.js",
+    "start": "node --env-file=.env server.js",
+    "send-value": "node --env-file=.env send-value.js",
     "dev": "node --watch server.js"
   },
   "dependencies": {
